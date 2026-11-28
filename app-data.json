@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updatedAt": "2026-11-28T12:26:00Z",
   "appName": "ابو سته",
   "tagline": "دواجن · لحوم · مصنعات",
@@ -8,7 +8,17 @@
   "about": "محل أبو سته في الميدوب - أسيوط: نختار اللحوم بعناية، نذبح الدواجن يومياً، ونجهّز المصنعات في نفس اليوم لتصلك طازجة.",
   "phone": "201120893349",
   "location": "الميدوب، خلف مستشفى الشاملة، أسيوط",
-  "facebookUrl": "https://www.facebook.com/share/1HUZuyeeVz/",
+  "facebookUrl": "https://www.facebook.com/share/1EuhjjjeBj/",
+  "announcements": [
+    {
+      "id": "fb-abu-sitta-2026-11-28",
+      "title": "تابع عروض أبو سته الجديدة",
+      "body": "شاهد أحدث العروض والفيديوهات على صفحة أبو سته الرسمية",
+      "createdAt": "2026-11-28",
+      "postUrl": "https://www.facebook.com/share/1EuhjjjeBj/",
+      "image": ""
+    }
+  ],
   "deliveryTime": "يومياً من ٢ ظهراً إلى ١٠ مساءً",
   "deliveryFee": 15,
   "freeDeliveryAbove": 350,
