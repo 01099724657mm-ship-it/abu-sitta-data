@@ -1,0 +1,37 @@
+{
+  "appName": "أبو سته",
+  "tagline": "دواجن · لحوم · مصنعات",
+  "heroTitle": "لحوم ودواجن طازجة\nغلة بيتك كل يوم",
+  "heroBody": "من المزرعة إلى باب بيتك: دواجن مذبوحة يومياً، لحوم مختارة بعناية، ومصنعات بلدية بأسعار تحبها.",
+  "about": "إحنا نعرف إن الغلة أمانة. بنختار اللحمة بأنفسنا، بنذبح الدجاج يومياً، وبنصنع المصنعات في نفس اليوم عشان توصلك طازجة.",
+  "phone": "",
+  "address": "القاهرة",
+  "primary": "7A1F2B",
+  "secondary": "B87C46",
+  "categories": ["الكل", "دواجن", "لحوم", "مصنعات"],
+  "products": [
+    {"name":"دجاج كامل طازج","desc":"مذبوح يومياً · مغلف بعناية","category":"دواجن","price":24,"icon":"local_dining"},
+    {"name":"صدور دجاج","desc":"قطع كبيرة بدون عظم","category":"دواجن","price":38,"icon":"restaurant_menu"},
+    {"name":"أفخاد دجاج","desc":"لحم غني بالعصارة","category":"دواجن","price":32,"icon":"set_meal"},
+    {"name":"جناح دجاج","desc":"مناسب للشوي والقلي","category":"دواجن","price":28,"icon":"outdoor_grill"},
+    {"name":"كبد دجاج","desc":"طازج ونظيف","category":"دواجن","price":22,"icon":"local_dining"},
+    {"name":"دجاج متبل","desc":"جاهز للشوي · بهارات خاصة","category":"دواجن","price":31,"icon":"outdoor_grill"},
+    {"name":"لحم عجل","desc":"قطع طازجة حسب الطلب","category":"لحوم","price":88,"icon":"restaurant"},
+    {"name":"لحم ضاني","desc":"طري ومميز للعزائم","category":"لحوم","price":112,"icon":"set_meal"},
+    {"name":"كفتة بلدية","desc":"مفرومة يدوياً ومتبلة","category":"لحوم","price":65,"icon":"outdoor_grill"},
+    {"name":"شيش طاووق","desc":"متبل جاهز للأسياخ","category":"لحوم","price":72,"icon":"outdoor_grill"},
+    {"name":"استيك بقري","desc":"قطع سميكة طازجة","category":"لحوم","price":125,"icon":"restaurant"},
+    {"name":"لحم مفروم","desc":"نسبة دهون متوازنة","category":"لحوم","price":78,"icon":"local_dining"},
+    {"name":"سجق بلدي","desc":"مصنع لدينا يومياً","category":"مصنعات","price":55,"icon":"fastfood"},
+    {"name":"بسطرمة","desc":"مملحة ومتبلة","category":"مصنعات","price":72,"icon":"lunch_dining"},
+    {"name":"لحم مقدد","desc":"شرائح رقيقة للإفطار","category":"مصنعات","price":66,"icon":"lunch_dining"},
+    {"name":"ناجتس دجاج","desc":"مقرمش · جاهز للقلي","category":"مصنعات","price":42,"icon":"fastfood"},
+    {"name":"مرتديلا دجاج","desc":"شرائح جاهزة","category":"مصنعات","price":48,"icon":"lunch_dining"},
+    {"name":"هوت دوج","desc":"للوجبات السريعة","category":"مصنعات","price":36,"icon":"fastfood"}
+  ],
+  "offers": [
+    {"name":"عزومة العائلة","desc":"دجاجتان + 1 كجم لحم + مصنعات","code":"ABO10","price":165},
+    {"name":"شوي مشكل","desc":"شيش طاووق + كفتة + سجق","code":"GRILL15","price":189},
+    {"name":"غلة البيت","desc":"دجاج كامل + أرز + صلصة","code":"HOME20","price":59}
+  ]
+}
